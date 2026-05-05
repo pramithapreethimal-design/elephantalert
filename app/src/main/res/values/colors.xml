@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_dark">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="icon_background">#2A2A2A</color>
+
+    <!-- Text Colors -->
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#707070</color>
+
+    <!-- Accents & States -->
+    <color name="safe">#4CAF50</color> <!-- Green for safe driving -->
+    <color name="primary_button">#3F51B5</color> <!-- Change to your preferred button color -->
+</resources>

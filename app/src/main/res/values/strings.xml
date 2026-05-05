@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Elephant Alert</string>
+    <string name="title_safe_driving">Safe Driving</string>
+    <string name="btn_safety_tips">Safety Tips</string>
+    <string name="btn_report_sighting">Report Sighting</string>
+
+
+    <!-- Report Screen Strings -->
+    <string name="title_report_sighting">Report Sighting</string>
+    <string name="label_location">Location (Auto-captured)</string>
+    <string name="text_fetching_location">Fetching location...</string>
+    <string name="label_notes">Additional Notes (Optional)</string>
+    <string name="hint_notes">e.g., Elephant crossing, herd with calves...</string>
+    <string name="btn_submit_report">SUBMIT REPORT</string>
+</resources>

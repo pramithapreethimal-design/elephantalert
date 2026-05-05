@@ -1,0 +1,4 @@
+[
+  {"name": "anuradhpura Highway", "latitude": 6.9271, "longitude": 79.8612, "radiusMeters": 500, "isActive": true},
+  {"name": "habarana Forest Road", "latitude": 7.2906, "longitude": 80.6337, "radiusMeters": 800, "isActive": true}
+]
